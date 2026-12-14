@@ -1,0 +1,50 @@
+/* Softshell Studios site. Colours follow Remora's "Reef Gauge" theme.
+   System fonts only: the site loads nothing from third parties. */
+:root {
+  color-scheme: light dark;
+  --bg: #e3efec; --card: #fbfdfc; --ink: #0f2f2e; --muted: #49686a; --line: #d4e4e0;
+  --accent: #0d6e65; --panel: #0f2f2e; --panel-ink: #e4f2ee; --cta: #6fd1b8;
+  --f-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1f21; --card: #12302f; --ink: #e4f2ee; --muted: #9dbcb6; --line: #1e4846;
+    --accent: #6fd1b8; --panel: #071a1b;
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); }
+body { font: 17px/1.6 var(--f-body); margin: 0; }
+a { color: var(--accent); text-underline-offset: 2px; }
+
+.top { background: var(--panel); color: var(--panel-ink); }
+.top .wrap { display: flex; align-items: center; gap: 1rem; padding-top: .9rem; padding-bottom: .9rem; }
+.top a { color: var(--panel-ink); text-decoration: none; }
+.brand { font-weight: 700; letter-spacing: .01em; }
+.top nav { margin-left: auto; display: flex; gap: 1.1rem; font-size: .95rem; }
+.top nav a { opacity: .8; }
+.top nav a:hover { opacity: 1; }
+
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+main.wrap { padding-top: 2.25rem; padding-bottom: 4rem; }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .35rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 .5rem; }
+.lede { font-size: 1.15rem; color: var(--muted); margin-top: .25rem; }
+.meta { color: var(--muted); font-size: .92rem; margin-top: 0; }
+
+.summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--cta);
+           border-radius: 8px; padding: .8rem 1.1rem; }
+.cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); margin-top: 1.5rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.25rem; }
+.card h2 { margin: 0 0 .25rem; }
+.card p { margin: .25rem 0 .75rem; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; font-size: .95rem; }
+
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .5rem; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+code { font-size: .9em; }
+
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+footer .wrap { padding-top: 1.25rem; padding-bottom: 2rem; }

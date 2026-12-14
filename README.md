@@ -1,0 +1,28 @@
+# softshellstudios.github.io
+
+Public website for Softshell Studios: app pages and privacy policies, served by GitHub Pages.
+
+| URL | File |
+|---|---|
+| `/` | `index.html` |
+| `/remora/` | `remora/index.html` |
+| `/remora/privacy/` | `remora/privacy/index.html` (Play Console privacy URL for Remora) |
+| `/remora-check/` | `remora-check/index.html` |
+| `/remora-check/privacy/` | `remora-check/privacy/index.html` (Play Console privacy URL for Remora Check) |
+
+Plain HTML plus one stylesheet (`assets/site.css`). No build step, and no third-party scripts or fonts.
+`.nojekyll` tells Pages to serve the files as they are.
+
+## Publishing
+
+1. Push to `main` in the `softshellstudios/softshellstudios.github.io` repo.
+2. Repo **Settings → Pages**: source = deploy from branch, `main`, folder `/ (root)`.
+3. Custom domain, once bought: enter it under **Settings → Pages → Custom domain**. That creates the `CNAME`
+   file. Then tick **Enforce HTTPS**.
+
+Commits here use the studio identity (`git config user.name/user.email` is set locally in this repo).
+
+## Updating a privacy policy
+
+Change the page and bump its "Effective" date. If what an app collects changes, update its Play Console
+Data safety form to match.
