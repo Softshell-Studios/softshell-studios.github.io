@@ -1,4 +1,4 @@
-# softshellstudios.github.io
+# softshell-studios.github.io
 
 Public website for Softshell Studios: app pages and privacy policies, served by GitHub Pages.
 
@@ -15,7 +15,7 @@ Plain HTML plus one stylesheet (`assets/site.css`). No build step, and no third-
 
 ## Publishing
 
-1. Push to `main` in the `softshellstudios/softshellstudios.github.io` repo.
+1. Push to `main` in the `Softshell-Studios/softshell-studios.github.io` repo (live at https://softshell-studios.github.io/).
 2. Repo **Settings → Pages**: source = deploy from branch, `main`, folder `/ (root)`.
 3. Custom domain, once bought: enter it under **Settings → Pages → Custom domain**. That creates the `CNAME`
    file. Then tick **Enforce HTTPS**.
