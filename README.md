@@ -8,7 +8,8 @@ Public website for Softshell Studios: app pages and privacy policies, served by 
 | `/remora/` | `remora/index.html` |
 | `/remora/privacy/` | `remora/privacy/index.html` (Play Console privacy URL for Remora) |
 | `/remora/terms/` | `remora/terms/index.html` (Play Console terms URL for Remora) |
-| `/remora-check/` | `remora-check/index.html` |
+| `/remora/compatibility/` | `remora/compatibility/index.html` (model × feature list; linked from the Play description) |
+| `/remora-check/` | `remora-check/index.html` (says the check is now part of Remora; kept so old links work) |
 | `/remora-check/privacy/` | `remora-check/privacy/index.html` (Play Console privacy URL for Remora Check) |
 
 Plain HTML plus one stylesheet (`assets/site.css`). No build step, and no third-party scripts or fonts.
