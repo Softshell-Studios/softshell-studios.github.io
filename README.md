@@ -7,6 +7,7 @@ Public website for Softshell Studios: app pages and privacy policies, served by 
 | `/` | `index.html` |
 | `/remora/` | `remora/index.html` |
 | `/remora/privacy/` | `remora/privacy/index.html` (Play Console privacy URL for Remora) |
+| `/remora/terms/` | `remora/terms/index.html` (Play Console terms URL for Remora) |
 | `/remora-check/` | `remora-check/index.html` |
 | `/remora-check/privacy/` | `remora-check/privacy/index.html` (Play Console privacy URL for Remora Check) |
 
@@ -20,7 +21,13 @@ Plain HTML plus one stylesheet (`assets/site.css`). No build step, and no third-
 3. Custom domain, once bought: enter it under **Settings → Pages → Custom domain**. That creates the `CNAME`
    file. Then tick **Enforce HTTPS**.
 
-Commits here use the studio identity (`git config user.name/user.email` is set locally in this repo).
+Commits here use the studio identity, set locally in this repo. A fresh clone on another computer
+doesn't carry it, so set it again there before the first commit:
+
+```
+git config user.name "Softshell Studios"
+git config user.email softshellstudios@proton.me
+```
 
 ## Updating a privacy policy
 

@@ -14,16 +14,31 @@
 
 <main class="wrap">
 <h1>Remora Privacy Policy</h1>
-<p class="meta">Effective 13 December 2026 · Remora for Android (<code>com.remoravac.app</code>) · developed by Softshell Studios</p>
+<p class="meta">Effective 15 December 2026 · Remora for Android (<code>com.remoravac.app</code>) · developed by Softshell Studios</p>
 
 <p class="summary"><strong>In short:</strong> Remora runs entirely on your phone and your home Wi-Fi.
 It has no accounts, no analytics, no ads and no tracking, and it does not send any data to us
-or to anyone else over the internet.</p>
+or to anyone else over the internet. The one-time unlock is bought through Google Play, which handles
+the payment.</p>
 
 <h2>What Remora does</h2>
 <p>Remora lets you control a compatible robot vacuum directly over your local Wi-Fi network.
 It runs a small server inside the app that only your phone can reach, and it talks to the robot
-on your home network. It does not use the internet for any of its features.</p>
+on your home network. Apart from the purchase through Google Play, it does not use the internet
+for any of its features.</p>
+<p>Without buying anything you can run a free compatibility check and try a demo. The demo uses a
+made-up home and never connects to a robot.</p>
+
+<h2>The compatibility check</h2>
+<p>The check looks for your robot on your home network: it tries the addresses on your Wi-Fi network
+for the connection robots use, or the address you type in. When it finds a robot, it reads the robot's
+status and asks for its saved map, which changes nothing on the robot. For some other devices it reads
+the name in their security certificate, without sending them anything. The results are shown on your
+phone and are not stored or sent anywhere.</p>
+<p>If you tap "Copy results", a short text report is put on your clipboard. It contains the steps and their
+results, the robot's local network address, its state and battery level, the size of its map, the number
+of rooms and the robot's firmware details. It is only sent to us if you choose to paste it into an email.
+We use a report you send only to answer you and to improve the list of supported robots.</p>
 
 <h2>Information stored on your phone</h2>
 <p>To work, Remora keeps the following in the app's private storage on your device. It never leaves
@@ -34,28 +49,30 @@ your phone through the app.</p>
   <tr><td>Your robot's map, rooms and settings, including any no-go zones</td><td>To show the map and send cleaning commands.</td></tr>
   <tr><td>Recent robot events (for example "stuck" or "finished")</td><td>To show history and alerts.</td></tr>
   <tr><td>Optional recordings of messages between the app and the robot</td><td>Only if you turn recording on, for troubleshooting. You can view, download and delete them in the app.</td></tr>
-  <tr><td>Your licence key, if the app asks for one</td><td>So you only need to enter it once.</td></tr>
+  <tr><td>Whether your Google Play account owns the unlock</td><td>So Remora opens without asking Google Play each time, including without internet.</td></tr>
 </table>
 <p>Uninstalling the app or clearing its data in Android settings deletes all of this.</p>
 
-<h2>Device identifier and licence keys</h2>
-<p>Some licences are tied to one phone. In that case the activation screen shows your phone's Android ID,
-a code Android gives each app. The app reads it only to check your licence on the device; it does not send it anywhere.
-If you choose to send us that code so we can create a key for your phone, we use it only to create and support
-that licence, together with the name you give us for the licence and the details you send us when you buy or ask
-for a key. We keep them only for as long as needed to provide and support your licence.</p>
+<h2>Purchases</h2>
+<p>The full app is unlocked by a one-time in-app purchase through Google Play. Google handles the payment
+and your payment details under <a href="https://policies.google.com/privacy">Google's privacy policy</a>;
+we never see your card or payment details. To check whether your account owns the unlock, the app asks
+Google Play on your phone and stores only the answer. Like every developer selling on Google Play, we
+receive order records from Google (such as the order number, date, price and country) for tax, refunds and
+support. We don't use them for anything else.</p>
 
 <h2>Permissions</h2>
 <ul>
   <li><strong>Network and Wi-Fi access</strong>: to find and talk to the robot on your local network.</li>
   <li><strong>Notifications</strong>: to alert you when the robot is stuck, has an error or has finished. Optional.</li>
   <li><strong>Foreground service and wake lock</strong>: to keep the connection to the robot running while the screen is off.</li>
+  <li><strong>Google Play billing</strong>: to buy the unlock and restore it if you reinstall.</li>
 </ul>
 <p>Remora does not access your location, contacts, camera, microphone, photos or files.</p>
 
 <h2>Android backup</h2>
 <p>If you have Android backup turned on, Android may include Remora's app data (such as your robot settings and
-licence key) in your device backup, which is stored in your Google account under Google's privacy policy.
+whether you've bought the unlock) in your device backup, which is stored in your Google account under Google's privacy policy.
 We cannot see these backups. You can turn backup off in Android settings.</p>
 
 <h2>Sharing and selling</h2>
@@ -81,6 +98,6 @@ Product names are used only to describe compatibility.</p>
 <p>Questions or requests about your data: <a href="mailto:softshellstudios@proton.me">softshellstudios@proton.me</a></p>
 </main>
 
-<footer><div class="wrap">© 2026 Softshell Studios</div></footer>
+<footer><div class="wrap">© 2026 Softshell Studios · <a href="/remora/privacy/">Privacy</a> · <a href="/remora/terms/">Terms</a></div></footer>
 </body>
 </html>
